@@ -510,10 +510,6 @@ transition: background-color 0.4s ease;
     height: 42px;
   }
 }
-
-.mp-top-title:active svg {
-  transform: translateY(0);
-}
 .mp-top-actions {
 display: flex;
 align-items: center;
@@ -779,16 +775,14 @@ color: #555555 !important;
 text-align: center !important;
 clear: both !important;
 }
-h1, h2, h3, h4, .toc-box, .map-section, ul.bibliografia li, ul.bibliography li {
+ h1, h2, h3, h4, .toc-box, .map-section, ul.bibliografia li, ul.bibliography li {
                 scroll-margin-top: 0 !important;
             }
-        } 
-    @media print {
-  .gis-metadata-note {
-    break-inside: avoid !important;
-    page-break-inside: avoid !important;
-  }
-}
+            .gis-metadata-note {
+                break-inside: avoid !important;
+                page-break-inside: avoid !important;
+            }
+        }   
 </style>
 <script type="application/ld+json">
 {
@@ -799,7 +793,7 @@ h1, h2, h3, h4, .toc-box, .map-section, ul.bibliografia li, ul.bibliography li {
   "description": "Strategic transport infrastructure development concept for the Płock agglomeration ensuring energy and defence security of Poland and NATO's eastern flank – S60 Expressway, City Ring Road, Railway Freight Bypass, and Multimodal Hub.",
   "inLanguage": "en",
   "datePublished": "2026-11-16",
-  "dateModified": "2026-11-22",
+  "dateModified": "2026-12-22",
   "url": "https://en.masterplan-plock.org/",
   "translationOfWork": {
     "@type": "TechArticle",
@@ -995,7 +989,7 @@ h1, h2, h3, h4, .toc-box, .map-section, ul.bibliografia li, ul.bibliography li {
 
     <hr>
 
-    <div class="toc-box" style="background-color: #ffffff; border: 1px solid #cbd5e0; border-radius: 6px; padding: 20px; margin: 35px 0; color: #4a5568;">
+    <div id="toc" class="toc-box" style="background-color: #ffffff; border: 1px solid #cbd5e0; border-radius: 6px; padding: 20px; margin: 35px 0; color: #4a5568;">
         <div class="toc-title" style="font-weight: bold; color: #4a5568; margin-bottom: 12px; font-size: 1.1rem;">TABLE OF CONTENTS</div>
 
         <div style="margin-top: 20px; margin-bottom: 0;">
@@ -1406,40 +1400,40 @@ h1, h2, h3, h4, .toc-box, .map-section, ul.bibliografia li, ul.bibliography li {
  </p>
 <ul class="bibliografia" style="padding-left: 20px; color: #333333; list-style-type: disc;">
 <li id="ref-en-1" style="margin-bottom: 15px; text-align: justify;">
-<strong style="color: #1a365d;">[1]</strong> <a href="https://drogi.gddkia.gov.pl" target="_blank" style="color: #1a365d; font-weight: 600; text-decoration: underline;">General Directorate for National Roads and Motorways (GDDKiA)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://drogi.gddkia.gov.pl">drogi.gddkia.gov.pl</a>]</span>&nbsp;– current and prospective development plans for the expressway and motorway network in central Poland, road construction status maps, and corridor studies (in Polish) [Accessed: 16 November 2026];
+<strong style="color: #1a365d;">[1]</strong> <a href="https://drogi.gddkia.gov.pl" target="_blank" rel="noopener noreferrer" style="color: #1a365d; font-weight: 600; text-decoration: underline;">General Directorate for National Roads and Motorways (GDDKiA)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://drogi.gddkia.gov.pl">drogi.gddkia.gov.pl</a>]</span>&nbsp;– current and prospective development plans for the expressway and motorway network in central Poland, road construction status maps, and corridor studies (in Polish) [Accessed: 16 November 2026];
     </li>
 <li id="ref-en-2" style="margin-bottom: 15px; text-align: justify;">
-       <strong style="color: #1a365d;">[2]</strong> <a href="https://www.gov.pl/web/infrastruktura" target="_blank" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Ministry of Infrastructure (Gov.pl Government Portal)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://www.gov.pl/web/infrastruktura">gov.pl/web/infrastruktura</a>]</span>&nbsp;– publicly available national development strategies and multi-year government programmes (RPBDK, KPK) (in Polish) [Accessed: 16 November 2026];
+       <strong style="color: #1a365d;">[2]</strong> <a href="https://www.gov.pl/web/infrastruktura" target="_blank" rel="noopener noreferrer" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Ministry of Infrastructure (Gov.pl Government Portal)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://www.gov.pl/web/infrastruktura">gov.pl/web/infrastruktura</a>]</span>&nbsp;– publicly available national development strategies and multi-year government programmes (RPBDK, KPK) (in Polish) [Accessed: 16 November 2026];
     </li>
 <li id="ref-en-3" style="margin-bottom: 15px; text-align: justify;">
-       <strong style="color: #1a365d;">[3]</strong> <a href="https://eur-lex.europa.eu/eli/dir/2012/18/oj/eng" target="_blank" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Directive 2012/18/EU of the European Parliament and of the Council (SEVESO III Directive)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://eur-lex.europa.eu/eli/dir/2012/18/oj/eng">eur-lex.europa.eu/eli/dir/2012/18/oj/eng</a>]</span>&nbsp;– of 4 July 2012 on the control of major-accident hazards involving dangerous substances (OJ L 197, 24.7.2012, pp. 1–37) [Accessed: 16 November 2026];
+       <strong style="color: #1a365d;">[3]</strong> <a href="https://eur-lex.europa.eu/eli/dir/2012/18/oj/eng" target="_blank" rel="noopener noreferrer" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Directive 2012/18/EU of the European Parliament and of the Council (SEVESO III Directive)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://eur-lex.europa.eu/eli/dir/2012/18/oj/eng">eur-lex.europa.eu/eli/dir/2012/18/oj/eng</a>]</span>&nbsp;– of 4 July 2012 on the control of major-accident hazards involving dangerous substances (OJ L 197, 24.7.2012, pp. 1–37) [Accessed: 16 November 2026];
     </li>
 <li id="ref-en-4" style="margin-bottom: 15px; text-align: justify;">
-       <strong style="color: #1a365d;">[4]</strong> <a href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010620627" target="_blank" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Sejm of the Republic of Poland – Environmental Protection Act (Title IV: Major Industrial Accidents)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010620627">isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010620627</a>]</span>&nbsp;– national transposition of the EU SEVESO III Directive on the control of major-accident hazards involving dangerous substances (in Polish) [Accessed: 16 November 2026];
+       <strong style="color: #1a365d;">[4]</strong> <a href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010620627" target="_blank" rel="noopener noreferrer" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Sejm of the Republic of Poland – Environmental Protection Act (Title IV: Major Industrial Accidents)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010620627">isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010620627</a>]</span>&nbsp;– national transposition of the EU SEVESO III Directive on the control of major-accident hazards involving dangerous substances (in Polish) [Accessed: 16 November 2026];
     </li>
     <li id="ref-en-5" style="margin-bottom: 15px; text-align: justify;">
-       <strong style="color: #1a365d;">[5]</strong> <a href="https://coemed.org/files/stanags/01_AJP/AJP-4.4_EDC_V1_E_2506.pdf" target="_blank" style="color: #1a365d; font-weight: 600; text-decoration: underline;">NATO Standardization Office (NSO)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://coemed.org/files/stanags/01_AJP/AJP-4.4_EDC_V1_E_2506.pdf">coemed.org/files/stanags/01_AJP/AJP-4.4_EDC_V1_E_2506.pdf</a>]</span>&nbsp;– standardisation agreements STANAG 2021 (Military Load Classification for bridges) and Allied Joint Doctrine for Movement AJP-4.4 (STANAG 2506 – movement support, logistics, and resilience) [Accessed: 16 November 2026];
+       <strong style="color: #1a365d;">[5]</strong> <a href="https://coemed.org/files/stanags/01_AJP/AJP-4.4_EDC_V1_E_2506.pdf" target="_blank" rel="noopener noreferrer" style="color: #1a365d; font-weight: 600; text-decoration: underline;">NATO Standardization Office (NSO)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://coemed.org/files/stanags/01_AJP/AJP-4.4_EDC_V1_E_2506.pdf">coemed.org/files/stanags/01_AJP/AJP-4.4_EDC_V1_E_2506.pdf</a>]</span>&nbsp;– standardisation agreements STANAG 2021 (Military Load Classification for bridges) and Allied Joint Doctrine for Movement AJP-4.4 (STANAG 2506 – movement support, logistics, and resilience) [Accessed: 16 November 2026];
     </li>
 <li id="ref-en-6" style="margin-bottom: 15px; text-align: justify;">
-       <strong style="color: #1a365d;">[6]</strong> <a href="https://www.gov.pl/web/klimat/powolanie-mazowieckiej-doliny-wodorowej" target="_blank" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Ministry of Climate and Environment (Gov.pl Government Portal)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://www.gov.pl/web/klimat/powolanie-mazowieckiej-doliny-wodorowej">gov.pl/web/klimat/powolanie-mazowieckiej-doliny-wodorowej</a>]</span>&nbsp;– Polish Hydrogen Strategy to 2030 with an Outlook to 2040 (PSW2040), including the establishment of the Mazovian Hydrogen Valley in Płock (in Polish) [Accessed: 16 November 2026];
+       <strong style="color: #1a365d;">[6]</strong> <a href="https://www.gov.pl/web/klimat/powolanie-mazowieckiej-doliny-wodorowej" target="_blank" rel="noopener noreferrer" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Ministry of Climate and Environment (Gov.pl Government Portal)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://www.gov.pl/web/klimat/powolanie-mazowieckiej-doliny-wodorowej">gov.pl/web/klimat/powolanie-mazowieckiej-doliny-wodorowej</a>]</span>&nbsp;– Polish Hydrogen Strategy to 2030 with an Outlook to 2040 (PSW2040), including the establishment of the Mazovian Hydrogen Valley in Płock (in Polish) [Accessed: 16 November 2026];
     </li>
 <li id="ref-en-7" style="margin-bottom: 15px; text-align: justify;">
-       <strong style="color: #1a365d;">[7]</strong> <a href="https://portpolska.pl/en" target="_blank" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Port Polska (Central Communication Port)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://portpolska.pl/en">portpolska.pl/en</a>]</span>&nbsp;– official strategic plans and alignments for the planned CMK North railway trunk line, the Baranów transport hub investment programme, and associated logistics centres [Accessed: 16 November 2026];
+       <strong style="color: #1a365d;">[7]</strong> <a href="https://portpolska.pl/en" target="_blank" rel="noopener noreferrer" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Port Polska (Central Communication Port)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://portpolska.pl/en">portpolska.pl/en</a>]</span>&nbsp;– official strategic plans and alignments for the planned CMK North railway trunk line, the Baranów transport hub investment programme, and associated logistics centres [Accessed: 16 November 2026];
     </li>
 <li id="ref-en-8" style="margin-bottom: 15px; text-align: justify;">
-       <strong style="color: #1a365d;">[8]</strong> <a href="https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng" target="_blank" style="color: #1a365d; font-weight: 600; text-decoration: underline;">European Union Law Repository (EUR-Lex)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng">eur-lex.europa.eu/eli/dir/1992/43/oj/eng</a>]</span>&nbsp;– Council Directive 92/43/EEC (Habitats Directive – IROPI procedure) and European Commission criteria for dual-use co-financing under CEF Transport – Military Mobility [Accessed: 16 November 2026];
+       <strong style="color: #1a365d;">[8]</strong> <a href="https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng" target="_blank" rel="noopener noreferrer" style="color: #1a365d; font-weight: 600; text-decoration: underline;">European Union Law Repository (EUR-Lex)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://eur-lex.europa.eu/eli/dir/1992/43/oj/eng">eur-lex.europa.eu/eli/dir/1992/43/oj/eng</a>]</span>&nbsp;– Council Directive 92/43/EEC (Habitats Directive – IROPI procedure) and European Commission criteria for dual-use co-financing under CEF Transport – Military Mobility [Accessed: 16 November 2026];
     </li>
 <li id="ref-en-9" style="margin-bottom: 15px; text-align: justify;">
-       <strong style="color: #1a365d;">[9]</strong> <a href="https://zsk.gov.pl/en" target="_blank" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Integrated Railway Network (ZSK Government Portal)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://zsk.gov.pl/en">zsk.gov.pl/en</a>]</span>&nbsp;– official multi-year development plan and schematic layout of railway corridors, new lines, and intermodal terminals [Accessed: 16 November 2026];
+       <strong style="color: #1a365d;">[9]</strong> <a href="https://zsk.gov.pl/en" target="_blank" rel="noopener noreferrer" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Integrated Railway Network (ZSK Government Portal)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://zsk.gov.pl/en">zsk.gov.pl/en</a>]</span>&nbsp;– official multi-year development plan and schematic layout of railway corridors, new lines, and intermodal terminals [Accessed: 16 November 2026];
     </li>
 <li id="ref-en-10" style="margin-bottom: 15px; text-align: justify;">
-       <strong style="color: #1a365d;">[10]</strong> <a href="https://en.plk-sa.pl" target="_blank" style="color: #1a365d; font-weight: 600; text-decoration: underline;">PKP Polskie Linie Kolejowe S.A. (PKP PLK)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://en.plk-sa.pl">en.plk-sa.pl</a>]</span>&nbsp;– upgrade plans for the existing railway network alongside regional parameters and consultations under the Integrated Railway Network (ZSK) programme [Accessed: 16 November 2026];
+       <strong style="color: #1a365d;">[10]</strong> <a href="https://en.plk-sa.pl" target="_blank" rel="noopener noreferrer" style="color: #1a365d; font-weight: 600; text-decoration: underline;">PKP Polskie Linie Kolejowe S.A. (PKP PLK)</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://en.plk-sa.pl">en.plk-sa.pl</a>]</span>&nbsp;– upgrade plans for the existing railway network alongside regional parameters and consultations under the Integrated Railway Network (ZSK) programme [Accessed: 16 November 2026];
     </li>
 <li id="ref-en-11" style="margin-bottom: 15px; text-align: justify;">
-      <strong style="color: #1a365d;">[11]</strong> <a href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220000655" target="_blank" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Sejm of the Republic of Poland – Act on Homeland Defence</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220000655">isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220000655</a>]</span>&nbsp;– institutional funding mechanisms for dual-use infrastructure via the Armed Forces Support Fund (FWSZ) (in Polish) [Accessed: 16 November 2026];
+      <strong style="color: #1a365d;">[11]</strong> <a href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220000655" target="_blank" rel="noopener noreferrer" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Sejm of the Republic of Poland – Act on Homeland Defence</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220000655">isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220000655</a>]</span>&nbsp;– institutional funding mechanisms for dual-use infrastructure via the Armed Forces Support Fund (FWSZ) (in Polish) [Accessed: 16 November 2026];
     </li>
 <li id="ref-en-12" style="margin-bottom: 0px; text-align: justify;">
-       <strong style="color: #1a365d;">[12]</strong> <a href="https://www.gov.pl/web/kmpsp-plock" target="_blank" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Municipal Headquarters of the State Fire Service in Płock</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://www.gov.pl/web/kmpsp-plock">gov.pl/web/kmpsp-plock</a>]</span>&nbsp;– External Operational and Rescue Plans for industrial chemical safety and civil crisis management zones under SEVESO III requirements (in Polish) [Accessed: 16 November 2026].
+       <strong style="color: #1a365d;">[12]</strong> <a href="https://www.gov.pl/web/kmpsp-plock" target="_blank" rel="noopener noreferrer" style="color: #1a365d; font-weight: 600; text-decoration: underline;">Municipal Headquarters of the State Fire Service in Płock</a><span class="tylko-druk" style="font-size: 0.85rem; font-style: italic; color: #555555;"> [Online access: <a href="https://www.gov.pl/web/kmpsp-plock">gov.pl/web/kmpsp-plock</a>]</span>&nbsp;– External Operational and Rescue Plans for industrial chemical safety and civil crisis management zones under SEVESO III requirements (in Polish) [Accessed: 16 November 2026].
     </li>
 </ul>
 
